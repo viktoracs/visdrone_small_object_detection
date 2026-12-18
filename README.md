@@ -1,6 +1,6 @@
 # Small-Object Detection on VisDrone with YOLOv3 and ResNet-50
 
-A custom PyTorch implementation of a YOLOv3-style detector adapted to aerial imagery. This project extends my [COCO object detector](https://github.com/viktoracs/yolov3) and explores the challenges of small-object detection through controlled experiments rather than adopting a newer detector.
+A custom PyTorch implementation of a YOLOv3-style detector adapted to aerial imagery. This project extends my [COCO object detector](https://github.com/viktoracs/yolov3) and explores the challenges of small-object detection through controlled experiments.
 
 ## Architecture and training
 
@@ -28,21 +28,6 @@ Euclidean anchor clustering outperformed IoU-based clustering in the tested setu
 | mAP50:95 | 18.53% |
 | AP50 | 35.67% |
 | AP75 | 16.90% |
-
-| Class | AP |
-|---|---:|
-| Pedestrian | 15.86% |
-| People | 11.31% |
-| Bicycle | 4.54% |
-| Car | 49.58% |
-| Van | 23.02% |
-| Truck | 18.24% |
-| Tricycle | 10.90% |
-| Awning-tricycle | 5.12% |
-| Bus | 30.92% |
-| Motor | 15.77% |
-
-The test-dev evaluation uses the [third-party Python port](https://github.com/tjiiv-cprg/visdrone-det-toolkit-python) of the official DET evaluation toolkit.
 
 ### VisDrone2019-DET-test-dev Results
 
