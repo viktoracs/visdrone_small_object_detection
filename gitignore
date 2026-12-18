@@ -1,0 +1,14 @@
+# Source-only repository: permit Python scripts and repository metadata only.
+# Root-level files are tracked; all subdirectories are excluded by default.
+/*
+!/*.py
+!/README.md
+!/.gitignore
+!/LICENSE
+!/anchors.json
+
+# Never track locally generated files or sensitive configuration.
+.env
+.env.*
+__pycache__/
+*.pyc
