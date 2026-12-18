@@ -351,7 +351,7 @@ Class 9 AP = 8.221662521362305%
 
 Summary:
 
-Out of curiosity and because I'm also interested in drone technolgy, I wanted to investigate how my previous YOLOv3-style detector preforms on the VisDrone dataset. Although YOLOv3 is no longer a state-of-the-art architecture, adapting it to small-object detection was a natural next step for me.
+Out of curiosity and because I'm also interested in drone technology, I wanted to investigate how my previous YOLOv3-style detector preforms on the VisDrone dataset. Although YOLOv3 is no longer a state-of-the-art architecture, adapting it to small-object detection was a natural next step for me.
 
 The main challenges of this dataset are the large number of small objects in aerial drone imagery and the significant class imbalance, with cars and pedestrians being the dominant categories. 
 
@@ -367,7 +367,7 @@ The video inference was performed on the VisDrone2019-VID-val sequences with 0.5
 
 Benchmarked on an NVIDIA GeForce RTX 4070 (for now). The detector achieves inference throughput of 57.77 FPS (17.31 ms/frame) at the input resolution of 608x608.
 
-Based on the annotation convetions of the dataset bicycle + people are legitimate overlapping detections.
+Based on the annotation conventions of the dataset bicycle + people are legitimate overlapping detections.
 
 """
 
