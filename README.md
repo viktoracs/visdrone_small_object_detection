@@ -21,40 +21,57 @@ Euclidean anchor clustering outperformed IoU-based clustering in the tested setu
 
 ## Results
 
-Local validation results (COCO-style AP - ignored regions are not fully handled) based on experiment K:
+### Local validation results (COCO-style AP - ignored regions are not fully handled) based on experiment K:
 
-Local mAP50:95=0.1853; AP50=0.3567; AP75=0.1690
-pedestrian        : 0.1586
-people            : 0.1131
-bicycle           : 0.0454
-car               : 0.4958
-van               : 0.2302
-truck             : 0.1824
-tricycle          : 0.1090
-awning-tricycle   : 0.0512
-bus               : 0.3092
-motor             : 0.1577
+| Metric | Score |
+|---|---:|
+| mAP50:95 | 18.53% |
+| AP50 | 35.67% |
+| AP75 | 16.90% |
 
-The test-dev evaluation uses the [third-party Python port](https://github.com/tjiiv-cprg/visdrone-det-toolkit-python) of the official DET evaluation toolkit:
+| Class | AP |
+|---|---:|
+| Pedestrian | 15.86% |
+| People | 11.31% |
+| Bicycle | 4.54% |
+| Car | 49.58% |
+| Van | 23.02% |
+| Truck | 18.24% |
+| Tricycle | 10.90% |
+| Awning-tricycle | 5.12% |
+| Bus | 30.92% |
+| Motor | 15.77% |
 
-Evaluation completed. The performance of the detector is presented as follows.
-Average Precision  (AP) @[ IoU=0.50:0.95 | maxDets=500 ] = 17.219348907470703%.
-Average Precision  (AP) @[ IoU=0.50      | maxDets=500 ] = 34.02923583984375%.
-Average Precision  (AP) @[ IoU=0.75      | maxDets=500 ] = 15.786280632019043%.
-Average Recall     (AR) @[ IoU=0.50:0.95 | maxDets=  1 ] = 1.2699166536331177%.
-Average Recall     (AR) @[ IoU=0.50:0.95 | maxDets= 10 ] = 9.353306770324707%.
-Average Recall     (AR) @[ IoU=0.50:0.95 | maxDets=100 ] = 23.318309783935547%.
-Average Recall     (AR) @[ IoU=0.50:0.95 | maxDets=500 ] = 27.234952926635742%.
-Class 0 AP = 7.82289981842041%
-Class 1 AP = 4.512382507324219%
-Class 2 AP = 2.4646902084350586%
-Class 3 AP = 38.76025390625%
-Class 4 AP = 15.480656623840332%
-Class 5 AP = 15.957784652709961%
-Class 6 AP = 7.7071685791015625%
-Class 7 AP = 4.821678161621094%
-Class 8 AP = 28.32443618774414%
-Class 9 AP = 8.221662521362305%
+The test-dev evaluation uses the [third-party Python port](https://github.com/tjiiv-cprg/visdrone-det-toolkit-python) of the official DET evaluation toolkit.
+
+### VisDrone2019-DET-test-dev Results
+
+| Metric | Score |
+|---|---:|
+| AP50:95 | 17.22% |
+| AP50 | 34.03% |
+| AP75 | 15.79% |
+| AR1 | 1.27% |
+| AR10 | 9.35% |
+| AR100 | 23.32% |
+| AR500 | 27.23% |
+
+### Per-Class Average Precision (IoU 0.50:0.95)
+
+| Class | Local Validation AP | Test-dev AP |
+|---|---:|---:|
+| Pedestrian | 15.86% | 7.82% |
+| People | 11.31% | 4.51% |
+| Bicycle | 4.54% | 2.46% |
+| Car | 49.58% | 38.76% |
+| Van | 23.02% | 15.48% |
+| Truck | 18.24% | 15.96% |
+| Tricycle | 10.90% | 7.71% |
+| Awning-tricycle | 5.12% | 4.82% |
+| Bus | 30.92% | 28.32% |
+| Motor | 15.77% | 8.22% |
+
+Evaluated using the [Python port of the official VisDrone DET toolkit](https://github.com/tjiiv-cprg/visdrone-det-toolkit-python).
 
 ## Usage
 
